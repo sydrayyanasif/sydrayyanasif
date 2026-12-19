@@ -8,9 +8,13 @@ I build AI agents and document retrieval systems in Python. My recent experiment
 
 ## Featured project · [LocalMind 2.0](https://github.com/sydrayyanasif/LocalMind)
 
+**[Try LocalMind in your browser →](https://sydrayyanasif.github.io/LocalMind/)** · Choose **Try two sample documents** to compare library policies. The demo quotes source passages and clears your files and chats on reload. No installation or API key needed.
+
 I built LocalMind to make it easy to check an answer against the original document. Import PDFs, Word files, slides or spreadsheets, compare two sources side by side, and open a numbered citation to read the passage behind a claim.
 
 [![LocalMind showing a 21-day loan period beside the highlighted passage in a sample library policy](https://sydrayyanasif.github.io/media/localmind-citation.png)](https://github.com/sydrayyanasif/LocalMind)
+
+The [desktop app](https://github.com/sydrayyanasif/LocalMind#readme) adds model-generated answers and a persistent library.
 
 - **Retrieval** combines BM25 with optional local MiniLM embeddings. Keyword search works without a model.
 - **Follow-up questions** use recent turns from the same selection of sources. SQLite saves the library and chats on the device.
