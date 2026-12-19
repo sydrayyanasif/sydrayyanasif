@@ -1,0 +1,29 @@
+# Syed Rayyan Ali
+
+**AI software engineer at Accenture · MCA, Aligarh Muslim University ’26**
+
+I build AI agents and document retrieval systems in Python. My recent experiments ask how to measure answer quality, when a retrieval system needs a second source, and whether a small neural network improves on a simple baseline.
+
+[Portfolio and demo videos](https://sydrayyanasif.github.io/) · [LinkedIn](https://www.linkedin.com/in/syed-rayyan-ali-a36387226/) · [Download my CV](https://sydrayyanasif.github.io/Syed-Rayyan-Ali-CV.pdf)
+
+## Selected projects
+
+| Project | What to explore | Try it |
+| --- | --- | --- |
+| [LLM Evaluation Lab](https://github.com/sydrayyanasif/llm-evaluation-lab) | Can answer length give away a hallucination? Compare three detectors on 4,000 held-out HaluEval answers. | [Demo](https://sydrayyanasif.github.io/llm-evaluation-lab/) |
+| [Graph RAG Intelligence](https://github.com/sydrayyanasif/graph-rag-intelligence) | Follow links between fictional documents to see when a second passage changes the answer. | [Demo](https://sydrayyanasif.github.io/graph-rag-intelligence/) |
+| [Streaming ML Platform](https://github.com/sydrayyanasif/streaming-ml-platform) | Replay 46,543 taxi trips in batches and watch prediction errors change as the model learns. | [Demo](https://sydrayyanasif.github.io/streaming-ml-platform/) |
+| [LocalMind](https://github.com/sydrayyanasif/LocalMind) | Explore documents locally with Ollama in a browser workspace. Includes a desktop interface for Windows. | [Local setup](https://github.com/sydrayyanasif/LocalMind#readme) |
+| [Neural Image Restoration](https://github.com/sydrayyanasif/neural-image-restoration) | Compare two neural networks against a bicubic baseline on grayscale crops or try an image of your own. | [Demo](https://sydrayyanasif.github.io/neural-image-restoration/) |
+| [MedVision Segmentation](https://github.com/sydrayyanasif/medvision-segmentation) | Change the mask threshold and inspect where two U-Net variants disagree on synthetic shapes. Educational use only. | [Demo](https://sydrayyanasif.github.io/medvision-segmentation/) |
+
+## Writing
+
+- [Why a 0.989 F1 score made me suspicious](https://sydrayyanasif.github.io/answer-length.html) — A length-only control reveals a shortcut in a hallucination benchmark.
+- [When bicubic interpolation beat my neural networks](https://sydrayyanasif.github.io/restoration.html) — What a 0.005 dB difference means on two test images.
+
+## Tools I use
+
+![Python](https://img.shields.io/badge/Python-194d67?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-194d67?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-914135?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-194d67?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-126354?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-194d67?style=flat-square&logo=docker&logoColor=white)
+
+I’m interested in applied NLP, retrieval evaluation and computer vision. [Connect on LinkedIn](https://www.linkedin.com/in/syed-rayyan-ali-a36387226/) to discuss a project.
