@@ -6,14 +6,25 @@ I build AI agents and document retrieval systems in Python. My recent experiment
 
 [Portfolio and demo videos](https://sydrayyanasif.github.io/) · [LinkedIn](https://www.linkedin.com/in/syed-rayyan-ali-a36387226/) · [Download my CV](https://sydrayyanasif.github.io/Syed-Rayyan-Ali-CV.pdf)
 
-## Selected projects
+## Featured project · [LocalMind 2.0](https://github.com/sydrayyanasif/LocalMind)
+
+I built LocalMind to make it easy to check an answer against the original document. Import PDFs, Word files, slides or spreadsheets, compare two sources side by side, and open a numbered citation to read the passage behind a claim.
+
+[![LocalMind showing a 21-day loan period beside the highlighted passage in a sample library policy](https://sydrayyanasif.github.io/media/localmind-citation.png)](https://github.com/sydrayyanasif/LocalMind)
+
+- **Retrieval** combines BM25 with optional local MiniLM embeddings. Keyword search works without a model.
+- **Follow-up questions** use recent turns from the same selection of sources. SQLite saves the library and chats on the device.
+- **Provider choice** starts local. Ollama runs on the device. Opting into Groq can send questions, source excerpts, filenames and recent context to the cloud. Find evidence stays local.
+
+[Setup guide](https://github.com/sydrayyanasif/LocalMind#first-use-on-a-new-computer) · [Retrieval tests](https://github.com/sydrayyanasif/LocalMind/blob/main/test_retrieval.py) · [Offline test runs](https://github.com/sydrayyanasif/LocalMind/actions/workflows/tests.yml)
+
+## More projects
 
 | Project | What to explore | Try it |
 | --- | --- | --- |
 | [LLM Evaluation Lab](https://github.com/sydrayyanasif/llm-evaluation-lab) | Can answer length give away a hallucination? Compare three detectors on 4,000 held-out HaluEval answers. | [Demo](https://sydrayyanasif.github.io/llm-evaluation-lab/) |
 | [Graph RAG Intelligence](https://github.com/sydrayyanasif/graph-rag-intelligence) | Follow links between fictional documents to see when a second passage changes the answer. | [Demo](https://sydrayyanasif.github.io/graph-rag-intelligence/) |
 | [Streaming ML Platform](https://github.com/sydrayyanasif/streaming-ml-platform) | Replay 46,543 taxi trips in batches and watch prediction errors change as the model learns. | [Demo](https://sydrayyanasif.github.io/streaming-ml-platform/) |
-| [LocalMind](https://github.com/sydrayyanasif/LocalMind) | Explore documents locally with Ollama in a browser workspace. Includes a desktop interface for Windows. | [Local setup](https://github.com/sydrayyanasif/LocalMind#readme) |
 | [Neural Image Restoration](https://github.com/sydrayyanasif/neural-image-restoration) | Compare two neural networks against a bicubic baseline on grayscale crops or try an image of your own. | [Demo](https://sydrayyanasif.github.io/neural-image-restoration/) |
 | [MedVision Segmentation](https://github.com/sydrayyanasif/medvision-segmentation) | Change the mask threshold and inspect where two U-Net variants disagree on synthetic shapes. Educational use only. | [Demo](https://sydrayyanasif.github.io/medvision-segmentation/) |
 
