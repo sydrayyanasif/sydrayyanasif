@@ -26,11 +26,11 @@ The [desktop app](https://github.com/sydrayyanasif/LocalMind#readme) adds model-
 
 | Project | What to explore | Try it |
 | --- | --- | --- |
-| [LLM Evaluation Lab](https://github.com/sydrayyanasif/llm-evaluation-lab) | Can answer length give away a hallucination? Compare three detectors on 4,000 held-out HaluEval answers. | [Demo](https://sydrayyanasif.github.io/llm-evaluation-lab/) |
-| [Graph RAG Intelligence](https://github.com/sydrayyanasif/graph-rag-intelligence) | Follow links between fictional documents to see when a second passage changes the answer. | [Demo](https://sydrayyanasif.github.io/graph-rag-intelligence/) |
-| [Streaming ML Platform](https://github.com/sydrayyanasif/streaming-ml-platform) | Replay 46,543 taxi trips in batches and watch prediction errors change as the model learns. | [Demo](https://sydrayyanasif.github.io/streaming-ml-platform/) |
-| [Neural Image Restoration](https://github.com/sydrayyanasif/neural-image-restoration) | Compare two neural networks against a bicubic baseline on grayscale crops or try an image of your own. | [Demo](https://sydrayyanasif.github.io/neural-image-restoration/) |
-| [MedVision Segmentation](https://github.com/sydrayyanasif/medvision-segmentation) | Change the mask threshold and inspect where two U-Net variants disagree on synthetic shapes. Educational use only. | [Demo](https://sydrayyanasif.github.io/medvision-segmentation/) |
+| [LLM Evaluation Lab](https://github.com/sydrayyanasif/llm-evaluation-lab) | Compare three detectors on 4,000 HaluEval answers. Filter by answer length and inspect the mistakes at different thresholds. | [Demo](https://sydrayyanasif.github.io/llm-evaluation-lab/) |
+| [Graph RAG Intelligence](https://github.com/sydrayyanasif/graph-rag-intelligence) | Follow a search through an interactive document graph. See how a link changes the ranking or import your own notes. | [Demo](https://sydrayyanasif.github.io/graph-rag-intelligence/) |
+| [Streaming ML Platform](https://github.com/sydrayyanasif/streaming-ml-platform) | Replay 46,543 taxi trips in 47 batches. Adjust the drift alert and compare fare errors with the median baseline. | [Demo](https://sydrayyanasif.github.io/streaming-ml-platform/) |
+| [Neural Image Restoration](https://github.com/sydrayyanasif/neural-image-restoration) | Drag the divider to compare two neural networks with bicubic upscaling. Try your own photo and save the result. | [Demo](https://sydrayyanasif.github.io/neural-image-restoration/) |
+| [MedVision Segmentation](https://github.com/sydrayyanasif/medvision-segmentation) | Explore 32 synthetic cases. Probe pixel probabilities and adjust the mask threshold to see where two U-Net variants disagree. | [Demo](https://sydrayyanasif.github.io/medvision-segmentation/) |
 
 ## Writing
 
