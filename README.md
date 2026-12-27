@@ -26,11 +26,11 @@ The [desktop app](https://github.com/sydrayyanasif/LocalMind#readme) adds model-
 
 | Project | What to explore | Try it |
 | --- | --- | --- |
-| [LLM Evaluation Lab](https://github.com/sydrayyanasif/llm-evaluation-lab) | Compare three detectors on 4,000 HaluEval answers. Filter by answer length and inspect the mistakes at different thresholds. | [Demo](https://sydrayyanasif.github.io/llm-evaluation-lab/) |
-| [Graph RAG Intelligence](https://github.com/sydrayyanasif/graph-rag-intelligence) | Follow a search through an interactive document graph. See how a link changes the ranking or import your own notes. | [Demo](https://sydrayyanasif.github.io/graph-rag-intelligence/) |
-| [Streaming ML Platform](https://github.com/sydrayyanasif/streaming-ml-platform) | Replay 46,543 taxi trips in 47 batches. Adjust the drift alert and compare fare errors with the median baseline. | [Demo](https://sydrayyanasif.github.io/streaming-ml-platform/) |
-| [Neural Image Restoration](https://github.com/sydrayyanasif/neural-image-restoration) | Drag the divider to compare two neural networks with bicubic upscaling. Try your own photo and save the result. | [Demo](https://sydrayyanasif.github.io/neural-image-restoration/) |
-| [MedVision Segmentation](https://github.com/sydrayyanasif/medvision-segmentation) | Explore 32 synthetic cases. Probe pixel probabilities and adjust the mask threshold to see where two U-Net variants disagree. | [Demo](https://sydrayyanasif.github.io/medvision-segmentation/) |
+| [LLM Evaluation Lab](https://github.com/sydrayyanasif/llm-evaluation-lab) | Matching the two classes by unique word count reduced the length-only detector’s AUC from 0.970 to 0.500. | [Demo](https://sydrayyanasif.github.io/llm-evaluation-lab/) · [Study](https://sydrayyanasif.github.io/llm-evaluation-lab/benchmark.html) |
+| [Graph RAG Intelligence](https://github.com/sydrayyanasif/graph-rag-intelligence) | Explore 12 PyPI packages and trace the dependencies behind requests, pandas and scikit-learn. | [Demo](https://sydrayyanasif.github.io/graph-rag-intelligence/) · [Study](https://sydrayyanasif.github.io/graph-rag-intelligence/benchmark.html) |
+| [Streaming ML Platform](https://github.com/sydrayyanasif/streaming-ml-platform) | Updating every 250 trips cut mean absolute error from $2.04 to $1.71 compared with updating every 4,000 trips. | [Demo](https://sydrayyanasif.github.io/streaming-ml-platform/) · [Study](https://sydrayyanasif.github.io/streaming-ml-platform/benchmark.html) |
+| [Neural Image Restoration](https://github.com/sydrayyanasif/neural-image-restoration) | Compare 48 patches from three more photographs. With added noise, SRCNN led on structural similarity while bicubic retained a slight PSNR lead. | [Demo](https://sydrayyanasif.github.io/neural-image-restoration/) · [Study](https://sydrayyanasif.github.io/neural-image-restoration/benchmark.html) |
+| [MedVision Segmentation](https://github.com/sydrayyanasif/medvision-segmentation) | U-Net averaged 0.966 Dice on synthetic shapes and 0.686 on an MRI atlas. Simple thresholding led on the atlas at 0.726. | [Demo](https://sydrayyanasif.github.io/medvision-segmentation/) · [Study](https://sydrayyanasif.github.io/medvision-segmentation/benchmark.html) |
 
 ## Writing
 
