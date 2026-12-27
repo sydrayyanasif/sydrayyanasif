@@ -6,7 +6,9 @@ I build AI agents and document retrieval systems in Python. My recent experiment
 
 [Portfolio and demo videos](https://sydrayyanasif.github.io/) · [LinkedIn](https://www.linkedin.com/in/syed-rayyan-ali-a36387226/) · [Download my CV](https://sydrayyanasif.github.io/Syed-Rayyan-Ali-CV.pdf)
 
-## Featured project · [LocalMind 2.0](https://github.com/sydrayyanasif/LocalMind)
+## Featured project · [LocalMind 3.0](https://github.com/sydrayyanasif/LocalMind)
+
+**[Explore the retrieval benchmark →](https://sydrayyanasif.github.io/LocalMind/benchmark.html)** · On 12 paraphrased questions, hybrid search placed the expected passage in the top three 11 times, compared with twice for keyword search. Both methods also returned unrelated results when evidence was missing.
 
 **[Try LocalMind in your browser →](https://sydrayyanasif.github.io/LocalMind/)** · Choose **Try two sample documents** to compare library policies. The demo quotes source passages and clears your files and chats on reload. No installation or API key needed.
 
