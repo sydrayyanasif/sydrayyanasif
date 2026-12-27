@@ -10,11 +10,11 @@ I build AI agents and document retrieval systems in Python. My recent experiment
 
 **[Explore the retrieval benchmark →](https://sydrayyanasif.github.io/LocalMind/benchmark.html)** · On 12 paraphrased questions, hybrid search placed the expected passage in the top three 11 times, compared with twice for keyword search. Both methods also returned unrelated results when evidence was missing.
 
-**[Try LocalMind in your browser →](https://sydrayyanasif.github.io/LocalMind/)** · Choose **Try two sample documents** to compare library policies. The demo quotes source passages and clears your files and chats on reload. No installation or API key needed.
+**[Try LocalMind in your browser →](https://sydrayyanasif.github.io/LocalMind/?v=3.0)** · Choose **Try two sample documents** to compare library policies. The demo quotes source passages and clears your files and chats on reload. No installation or API key needed.
 
 I built LocalMind to make it easy to check an answer against the original document. Import PDFs, Word files, slides or spreadsheets, compare two sources side by side, and open a numbered citation to read the passage behind a claim.
 
-[![LocalMind showing a 21-day loan period beside the highlighted passage in a sample library policy](https://sydrayyanasif.github.io/media/localmind-citation.png)](https://github.com/sydrayyanasif/LocalMind)
+[![LocalMind 3.0 comparing loan periods with highlighted passages from two sample PDFs](https://sydrayyanasif.github.io/media/localmind.png?v=3.0)](https://github.com/sydrayyanasif/LocalMind)
 
 The [desktop app](https://github.com/sydrayyanasif/LocalMind#readme) adds model-generated answers and a persistent library.
 
