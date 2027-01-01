@@ -34,6 +34,12 @@ The [desktop app](https://github.com/sydrayyanasif/LocalMind#readme) adds model-
 | [Neural Image Restoration](https://github.com/sydrayyanasif/neural-image-restoration) | Compare 48 patches from three more photographs. With added noise, SRCNN led on structural similarity while bicubic retained a slight PSNR lead. | [Demo](https://sydrayyanasif.github.io/neural-image-restoration/) · [Study](https://sydrayyanasif.github.io/neural-image-restoration/benchmark.html) |
 | [MedVision Segmentation](https://github.com/sydrayyanasif/medvision-segmentation) | U-Net averaged 0.966 Dice on synthetic shapes and 0.686 on an MRI atlas. Simple thresholding led on the atlas at 0.726. | [Demo](https://sydrayyanasif.github.io/medvision-segmentation/) · [Study](https://sydrayyanasif.github.io/medvision-segmentation/benchmark.html) |
 
+## Applications
+
+- [HomeawayHome](https://github.com/sydrayyanasif/HomeawayHome) · [Sample preview](https://sydrayyanasif.github.io/HomeawayHome/) · Housing search and booking. The full backend needs a configured database.
+- [Licentix](https://github.com/sydrayyanasif/licentix) · [Preview](https://sydrayyanasif.github.io/licentix/) · Licensing form validation and application interface.
+- [Appointment form study](https://github.com/sydrayyanasif/project02) · [Sample preview](https://sydrayyanasif.github.io/project02/) · Responsive fictional appointment slots.
+
 ## Writing
 
 - [Why a 0.989 F1 score made me suspicious](https://sydrayyanasif.github.io/answer-length.html) — A length-only control reveals a shortcut in a hallucination benchmark.
