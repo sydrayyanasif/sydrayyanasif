@@ -1,8 +1,8 @@
 # Syed Rayyan Ali
 
-**AI software engineer at Accenture · MCA, Aligarh Muslim University ’26**
+**Associate Software Engineer at Accenture · MCA, Aligarh Muslim University ’26**
 
-I build AI agents and document retrieval systems in Python. My recent experiments ask how to measure answer quality, when a retrieval system needs a second source, and whether a small neural network improves on a simple baseline.
+I build AI-assisted software and document retrieval systems in Python. My projects cover data pipelines, graph-based retrieval, parallel processing and machine learning evaluation.
 
 [Portfolio and demo videos](https://sydrayyanasif.github.io/) · [LinkedIn](https://www.linkedin.com/in/syed-rayyan-ali-a36387226/) · [Download my CV](https://sydrayyanasif.github.io/Syed-Rayyan-Ali-CV.pdf)
 
@@ -24,15 +24,19 @@ The [desktop app](https://github.com/sydrayyanasif/LocalMind#readme) adds model-
 
 [Setup guide](https://github.com/sydrayyanasif/LocalMind#first-use-on-a-new-computer) · [Retrieval tests](https://github.com/sydrayyanasif/LocalMind/blob/main/test_retrieval.py) · [Offline test runs](https://github.com/sydrayyanasif/LocalMind/actions/workflows/tests.yml)
 
-## More projects
+## Data engineering and AI projects
 
-| Project | What to explore | Try it |
+| Project | Focus | Evidence |
 | --- | --- | --- |
-| [LLM Evaluation Lab](https://github.com/sydrayyanasif/llm-evaluation-lab) | Matching the two classes by unique word count reduced the length-only detector’s AUC from 0.970 to 0.500. | [Demo](https://sydrayyanasif.github.io/llm-evaluation-lab/) · [Study](https://sydrayyanasif.github.io/llm-evaluation-lab/benchmark.html) |
-| [Graph RAG Intelligence](https://github.com/sydrayyanasif/graph-rag-intelligence) | Explore 12 PyPI packages and trace the dependencies behind requests, pandas and scikit-learn. | [Demo](https://sydrayyanasif.github.io/graph-rag-intelligence/) · [Study](https://sydrayyanasif.github.io/graph-rag-intelligence/benchmark.html) |
-| [Streaming ML Platform](https://github.com/sydrayyanasif/streaming-ml-platform) | Updating every 250 trips cut mean absolute error from $2.04 to $1.71 compared with updating every 4,000 trips. | [Demo](https://sydrayyanasif.github.io/streaming-ml-platform/) · [Study](https://sydrayyanasif.github.io/streaming-ml-platform/benchmark.html) |
-| [Neural Image Restoration](https://github.com/sydrayyanasif/neural-image-restoration) | Compare 48 patches from three more photographs. With added noise, SRCNN led on structural similarity while bicubic retained a slight PSNR lead. | [Demo](https://sydrayyanasif.github.io/neural-image-restoration/) · [Study](https://sydrayyanasif.github.io/neural-image-restoration/benchmark.html) |
-| [MedVision Segmentation](https://github.com/sydrayyanasif/medvision-segmentation) | U-Net averaged 0.966 Dice on synthetic shapes and 0.686 on an MRI atlas. Simple thresholding led on the atlas at 0.726. | [Demo](https://sydrayyanasif.github.io/medvision-segmentation/) · [Study](https://sydrayyanasif.github.io/medvision-segmentation/benchmark.html) |
+| [Streaming ML Platform](https://github.com/sydrayyanasif/streaming-ml-platform) | On 46,543 scored NYC taxi trips, updating every 250 trips gave $1.71 mean absolute error versus $2.04 every 4,000. | [Demo](https://sydrayyanasif.github.io/streaming-ml-platform/) · [Study](https://sydrayyanasif.github.io/streaming-ml-platform/benchmark.html) |
+| [Graph RAG Intelligence](https://github.com/sydrayyanasif/graph-rag-intelligence) | Explore 12 PyPI packages and compare dependency retrieval with direct lookup. | [Demo](https://sydrayyanasif.github.io/graph-rag-intelligence/) · [Study](https://sydrayyanasif.github.io/graph-rag-intelligence/benchmark.html) |
+| [Parallel Document Intelligence](https://github.com/sydrayyanasif/parallel-doc-intelligence) | Compare serial, thread, process and hybrid document pipelines with output parity checks. | [Benchmark guide](https://github.com/sydrayyanasif/parallel-doc-intelligence#benchmark-results) |
+| [LLM Evaluation Lab](https://github.com/sydrayyanasif/llm-evaluation-lab) | Matching answer lengths reduced the length-only detector’s AUC from 0.970 to 0.500 in the HaluEval experiment. | [Demo](https://sydrayyanasif.github.io/llm-evaluation-lab/) · [Study](https://sydrayyanasif.github.io/llm-evaluation-lab/benchmark.html) |
+
+## Computer vision studies
+
+- [Neural Image Restoration](https://github.com/sydrayyanasif/neural-image-restoration) · [Study](https://sydrayyanasif.github.io/neural-image-restoration/benchmark.html) · Compare noisy image reconstructions across three photographs.
+- [MedVision Segmentation](https://github.com/sydrayyanasif/medvision-segmentation) · [Study](https://sydrayyanasif.github.io/medvision-segmentation/benchmark.html) · Compare U-Net and thresholding on synthetic shapes and an MRI atlas.
 
 [Pinned research tables and source revisions](https://github.com/sydrayyanasif/sydrayyanasif.github.io/blob/main/research/README.md) support the selected benchmark claims above and below.
 
@@ -46,6 +50,11 @@ The [desktop app](https://github.com/sydrayyanasif/LocalMind#readme) adds model-
 
 - [Why a 0.989 F1 score made me suspicious](https://sydrayyanasif.github.io/answer-length.html) — A length-only control reveals a shortcut in a hallucination benchmark.
 - [When bicubic interpolation beat my neural networks](https://sydrayyanasif.github.io/restoration.html) — What a 0.005 dB difference means on two test images.
+
+## Education
+
+- **MCA**, Aligarh Muslim University, 2026 · 8.042/10, First Division with Distinction
+- **BSc (Honours), Physics**, Aligarh Muslim University, 2023 · 7.271/10, First Division
 
 ## Tools I use
 
