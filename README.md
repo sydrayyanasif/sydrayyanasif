@@ -34,6 +34,8 @@ The [desktop app](https://github.com/sydrayyanasif/LocalMind#readme) adds model-
 | [Neural Image Restoration](https://github.com/sydrayyanasif/neural-image-restoration) | Compare 48 patches from three more photographs. With added noise, SRCNN led on structural similarity while bicubic retained a slight PSNR lead. | [Demo](https://sydrayyanasif.github.io/neural-image-restoration/) · [Study](https://sydrayyanasif.github.io/neural-image-restoration/benchmark.html) |
 | [MedVision Segmentation](https://github.com/sydrayyanasif/medvision-segmentation) | U-Net averaged 0.966 Dice on synthetic shapes and 0.686 on an MRI atlas. Simple thresholding led on the atlas at 0.726. | [Demo](https://sydrayyanasif.github.io/medvision-segmentation/) · [Study](https://sydrayyanasif.github.io/medvision-segmentation/benchmark.html) |
 
+[Pinned research tables and source revisions](https://github.com/sydrayyanasif/sydrayyanasif.github.io/blob/main/research/README.md) support the selected benchmark claims above and below.
+
 ## Applications
 
 - [HomeawayHome](https://github.com/sydrayyanasif/HomeawayHome) · [Sample preview](https://sydrayyanasif.github.io/HomeawayHome/) · Housing search and booking. The full backend needs a configured database.
